@@ -46,7 +46,7 @@ vrptw_solver/
 │   │   ├── base_solver.py         # Defines the base class for solvers
 │   │   └── insertion_heuristic.py # Implementation of the insertion heuristic solver
 │   ├── utils.py                   # Includes data loading utilities
-│   └── visualization.py           # Provides visualization capabilities using Plotly
+│   └── view.py           # Provides visualization capabilities using Plotly
 │
 └── main.py                        # Main executable script
 ```
